@@ -4,7 +4,7 @@ import 'package:gse_weather/infrastructure/models/forecast_day_model.dart';
 void main() {
   group('ForecastDayModel', () {
     test('debe parsear correctamente un JSON completo', () {
-      // Arrange - datos de ejemplo como los devuelve la API
+      
       final json = {
         'datetime': '2026-05-28',
         'tempmax': 30.9,
@@ -36,7 +36,7 @@ void main() {
     });
 
     test('debe manejar campos opcionales nulos sin fallar', () {
-      // Arrange - JSON sin los campos opcionales
+      
       final json = {
         'datetime': '2026-05-28',
         'tempmax': 30.9,
@@ -49,7 +49,7 @@ void main() {
         'conditions': 'Despejado',
         'description': 'Día despejado.',
         'icon': 'clear-day',
-        // sin uvindex, cloudcover, sunrise, sunset
+        
       };
 
       // Act
