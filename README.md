@@ -87,7 +87,7 @@ Los datos se obtienen de la **VisualCrossing Timeline Weather API**.
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/usuario/gse-weather-test.git
+   git clone https://github.com/Kevin1909/gse-weather.git
    cd gse-weather-test
    ```
 
