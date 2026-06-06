@@ -150,7 +150,7 @@ class _EventsScreenState extends ConsumerState<EventsScreen> {
                                         borderRadius: BorderRadius.circular(8),
                                       ),
                                       child: Text(
-                                        'Riesgo: ${event.severeRisk!.toInt()}%',
+                                        'Riesgo severo: ${event.severeRisk!.toInt()}%',
                                         style: const TextStyle(
                                             color: Colors.white, fontSize: 12),
                                       ),
