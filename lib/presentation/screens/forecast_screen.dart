@@ -36,6 +36,8 @@ class _ForecastScreenState extends ConsumerState<ForecastScreen> {
       cityName: cityName,
     )));
 
+    
+    
     return Scaffold(
       backgroundColor: primaryColor,
       appBar: AppBar(

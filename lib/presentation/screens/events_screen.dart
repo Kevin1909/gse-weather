@@ -37,6 +37,9 @@ class _EventsScreenState extends ConsumerState<EventsScreen> {
       cityName: cityName,
     )));
 
+    
+  
+
     return Scaffold(
       backgroundColor: primaryColor,
       appBar: AppBar(
